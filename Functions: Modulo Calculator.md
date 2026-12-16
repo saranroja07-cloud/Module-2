@@ -12,8 +12,19 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+def result(a,b):
+
+    print("Modulo:", a%b)
+
+a = int(input("Enter first number: "))
+
+b = int(input("Enter second number: "))
+
+result(a,b)
 
 ## Output
+<img width="720" height="216" alt="image" src="https://github.com/user-attachments/assets/0ee6b526-0085-49af-8798-90df0c13b02e" />
+
 
 ## Result
+Thus, the python program that defines a function which accepts two values and returns their **modulo** using the `%` operator was executed successfully and the output was verified.
